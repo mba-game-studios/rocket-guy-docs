@@ -4,6 +4,9 @@ Rocket Guy oyununun herkese açık sayfaları (GitHub Pages).
 
 | Sayfa | Yol |
 | --- | --- |
+| Support (EN) – App Store *Support URL* | `index.html` → `/` |
+| Destek (TR) | `tr/index.html` → `/tr/` |
+| الدعم (AR) | `ar/index.html` → `/ar/` |
 | Privacy Policy (EN) | `privacy/index.html` → `/privacy/` |
 | Gizlilik Politikası (TR) | `privacy/tr/index.html` → `/privacy/tr/` |
 
