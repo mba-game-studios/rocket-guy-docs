@@ -1,3 +1,13 @@
 # Rocket Guy – Docs
 
-Rocket Guy oyununun herkese açık sayfaları.
+Rocket Guy oyununun herkese açık sayfaları (GitHub Pages).
+
+| Sayfa | Yol |
+| --- | --- |
+| Privacy Policy (EN) | `privacy/index.html` → `/privacy/` |
+| Gizlilik Politikası (TR) | `privacy/tr/index.html` → `/privacy/tr/` |
+
+## Yayınlama
+
+Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, klasör: `/ (root)`.
+Sayfa adresi `https://mba-game-studios.github.io/rocket-guy-docs/privacy/` olur; App Store Connect'teki *Privacy Policy URL* alanına bu adres girilir.
