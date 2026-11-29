@@ -10,4 +10,4 @@ Rocket Guy oyununun herkese açık sayfaları (GitHub Pages).
 ## Yayınlama
 
 Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, klasör: `/ (root)`.
-Sayfa adresi `https://mba-game-studios.github.io/rocket-guy-docs/privacy/` olur; App Store Connect'teki *Privacy Policy URL* alanına bu adres girilir.
+Sayfa adresi `https://mba-game-studios.github.io/rocket-guy-docs/privacy/` olur; App Store Connect ve Google Play Console'daki *Privacy Policy URL* alanına bu adres girilir.
